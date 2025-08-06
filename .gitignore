@@ -1,16 +1,52 @@
-
+# Client and Server dependencies
 client/node_modules
 server/node_modules
 
+# Log files
 client/npm-debug.log*
+server/npm-debug.log*
+**/logs/
+**/*.log
 
+# Build outputs
 client/build
+server/build
+dist/
 
+# Ignore environment files but keep examples
 **/.env*
 !**/.env*.example
 
-# ignore mongo data
+# Ignore MongoDB data but keep .gitkeep
 !server/docker/mongo-data
 server/docker/mongo-data/*
 !server/docker/mongo-data/.gitkeep
 
+# OS generated files
+**/.DS_Store
+**/Thumbs.db
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+
+# PM2 logs and process IDs
+pids/
+*.pid
+*.seed
+
+# Docker-related
+docker-compose.override.yml
+traefik/
+docker in progress/
+Dockerfile.backup
+**/.docker-temp
+
+# Optional: system-level junk or cache
+*.swp
+*.swo
+*.bak
+*.tmp
